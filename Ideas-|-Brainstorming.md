@@ -47,6 +47,7 @@ When the user types a command the app will first validate if it's the right comm
 _**Pros**_:
 * It gives users the full radare experience while keeping resources in control (no restarting the console as often).
 * A markdown extension could be made for expecting specific key sequences, so tutorials won't need to be coded.
+* I've found a working, beautiful console emulator @ https://github.com/webscopeio/react-console
 * ..
 
 _**Cons**_:
