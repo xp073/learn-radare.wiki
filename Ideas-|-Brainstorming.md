@@ -20,15 +20,52 @@ _**Cons**_:
 Explain the user how to do something, then ask user to do stuff (like seek to address 0x745ff) and expect an answer in return (s 0x745ff). I think this is how codeacademy does it, although not sure.
 
 _**Pros**_:
-* It gives the real radare experience. lol sounds like a hotel or smt.
 * This is not meant to be a tutorial on reverse engineering or exploit dev, so I'm good with not giving them the "full radare experience."
 * ..
 
 _**Cons**_:
 * How will it stay current?
+1. Call the help functions from radare on build and replace the help accordingly.
+2. It doesn't need to necessarily stay current for the basics and fully implemented features.
 * Will it be as interactive?
+
 * It'll only support limited ways of doing things, like you can't use a different command that does the same thing.
 * ..
 
 ---
+
+### frontend validation with backend
+
+So, I just looked at their (codeacademy's) python tutorial. It seems to run the code in the backend and have a console next to the coding area.
+
+Codeacademy's UI is divided into 3 columns. Left is the written part of the tutorial and the task (kinda like instructions). Middle is the scripting area and the right is the console.
+I'm thinking we could have a similiar UI with scripting area and console put into one 2-col wide console displaying radare. The textual part will still be to the left.
+
+When the user types a command the app will first validate if it's the right command with frontend logic, if it's the right command it'll send it to the backend and the console will update.
+**When the undoing logic get built in radare, users can be allowed to execute wrong commands and undo.**
+
+_**Pros**_:
+* It gives users the full radare experience while keeping resources in control (no restarting the console as often).
+* A markdown extension could be made for expecting specific key sequences, so tutorials won't need to be coded.
+* ..
+
+_**Cons**_:
+* It'll only support limited ways of doing things (but the author of the tutorial will be to blame, hahaha <evil laugh>), like you can't use a different command that does the same thing.
+* It still uses a backend. -> I know a free backend provider called heliohost. They have flask support, but I don't know if I can install radare on it.
+* There'll need to be many environments as people will patch files. -> maybe specify many versions of a file with the markdown extension I've mentioned earlier.
+* ..
+
+
+---
+### markdown extension
+
+_**Pros**_:
+* 
+* ..
+
+_**Cons**_:
+* 
+* ..
+
+
 
