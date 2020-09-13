@@ -56,16 +56,30 @@ _**Cons**_:
 * There'll need to be many environments as people will patch files. -> maybe specify many versions of a file with the markdown extension I've mentioned earlier.
 * ..
 
+---
+### frontend running with tutorial database backend
+
+Frontend will tap into the user's radare install dir and use r2pipe for javascript rather than running radare in the backend.
+
+_**Pros**_:
+* Doesn't require a beefy backend
+* I've found a working, beautiful console emulator @ https://github.com/webscopeio/react-console
+* ..
+
+_**Cons**_:
+* Users will need to install radare -> making it easier to go from tutorial to actual workflow but making it harder to get to tutorial.
 
 ---
 ### markdown extension
 
+This will be a way to expect key sequences at any point in tutorial.
+
 _**Pros**_:
-* 
+* Showdown has extension support -> https://github.com/showdownjs/showdown/wiki/Extensions
 * ..
 
 _**Cons**_:
-* 
+* Need to implement this in js.
 * ..
 
 
