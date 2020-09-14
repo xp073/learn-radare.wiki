@@ -68,19 +68,39 @@ _**Pros**_:
 
 _**Cons**_:
 * Users will need to install radare -> making it easier to go from tutorial to actual workflow but making it harder to get to tutorial.
-
+* This doesn't work because I couldn't figure out a way to tap into user's radare installation.
 ---
-### markdown extension
 
-This will be a way to expect key sequences at any point in tutorial.
+### standalone desktop app with pyqt
+
+Console emulator: https://github.com/lxqt/qtermwidget
+Qt display/edit markdown: https://github.com/smoqadam/pyqt-md-reader
+
 
 _**Pros**_:
-* Showdown has extension support -> https://github.com/showdownjs/showdown/wiki/Extensions
+* Doesn't require a website at all.
+* It will be much easier to make than a complex backend.
 * ..
 
 _**Cons**_:
-* Need to implement this in js.
+* Users may need to download tutorials -> maybe have a simple tutorial browsing site?
+* ..
+---
+
+### markdown extension
+
+Features:
+- Expect input with hints and the correct answer.
+- Automate certain points of tutorial by giving input.
+
+_**Pros**_:
+* Python-markdown has extension support.
 * ..
 
+_**Cons**_:
+* 
+* ..
 
-
+**_Syntax I'm thinking:_**
+<$ expect "aaa" hints=["it starts with a", "it is not recommended"] $>
+<$ automate "ood" $>
